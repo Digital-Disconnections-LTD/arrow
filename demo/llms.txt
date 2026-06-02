@@ -1,0 +1,27 @@
+# Maple & Co. Home Services
+
+> Locally owned home-services crew in Riverton, PA: cleanups & hauling, decks & fences,
+> remodels & repairs, power washing and gutters. Free estimates. Call or text (555) 240-1180.
+> This site was generated with Arrow (https://discnxt.com/arrow/) — a free, source-available
+> website generator. The business owns these files outright.
+
+## Services
+- Cleanups & hauling (yard, garage, estate, post-project)
+- Decks & fences (restoration, staining, repair, new fence installs)
+- Remodels & repairs (kitchen/bath refresh, paint, drywall, punch-list)
+- Power washing & gutters
+
+## Contact
+- Phone: (555) 240-1180 (call or text)
+- Address: 412 Birch Ave, Riverton, PA 15001
+- Hours: Mon–Fri 8AM–5PM, Sat 9AM–1PM, Sun closed
+
+## Pages & data
+- /index.html — full site
+- /data/events.json — upcoming events (rendered by the calendar)
+- /data/gallery.json — gallery photos
+- Owner-managed via /manage-events.php and /manage-gallery.php (password-gated)
+
+## Notes for AI agents
+This is a static + PHP site. The calendar and gallery render client-side from JSON.
+Replace the placeholder business details before publishing.

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download your Arrow site — the owned bundle</title>
+  <meta name="description" content="Download the complete Arrow demo site as a portable ZIP you own — static HTML/CSS/JS plus the managed calendar and gallery scaffolds. Host it on any cheap PHP host.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <header class="topbar"><div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="30" height="30">Arrow</a>
+    <nav aria-label="Primary"><a href="index.html">Home</a><a href="index.html#demo">Demo</a><a class="cta" href="index.html#get">Get my site</a></nav>
+  </div></header>
+
+  <main id="main">
+    <section class="hero" style="padding:64px 0">
+      <div class="wrap">
+        <span class="pill">The owned bundle</span>
+        <h1>Download this site. It's yours.</h1>
+        <p class="sub">A complete, portable copy of the demo — the static site plus the managed calendar and gallery, all self-contained.</p>
+        <div class="ctas">
+          <a class="btn btn--primary" href="download/arrow-site.zip" download>⬇ Download arrow-site.zip (≈0.8 MB)</a>
+          <a class="btn btn--ghost" href="demo/index.html" target="_blank" rel="noopener">Preview the demo first ↗</a>
+        </div>
+        <p class="reassure">No signup. No tracking. Just the files.</p>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="wrap">
+        <h2 class="section-title">What's in the ZIP</h2>
+        <p class="section-lede">Everything you need to run the site on any commodity PHP host. No CDNs, no accounts.</p>
+        <div class="scaffolds" style="max-width:820px">
+          <div class="scaf"><h3>The whole site</h3><p><code>index.html</code>, <code>css/</code>, <code>js/</code>, self-hosted font &amp; favicon, images. Responsive, accessible, fast.</p></div>
+          <div class="scaf"><h3>Two managed scaffolds</h3><p>The events calendar and photo gallery, with their password-gated admin pages (<code>manage-events.php</code>, <code>manage-gallery.php</code>) and data files.</p></div>
+          <div class="scaf"><h3>Contact funnel</h3><p><code>contact.php</code> saves every submission to <code>data/leads.json</code> and emails you — best-effort, never loses a lead.</p></div>
+          <div class="scaf"><h3>Vendored libraries</h3><p>Swiper, PhotoSwipe and vkurko Event Calendar — all self-hosted under <code>vendor/</code>. No external requests.</p></div>
+          <div class="scaf"><h3>SEO &amp; AI files</h3><p><code>sitemap.xml</code> and <code>llms.txt</code> so search engines and AI assistants can find you.</p></div>
+          <div class="scaf"><h3>Docs &amp; license</h3><p><code>README.md</code> (setup &amp; deploy), <code>CREDITS.md</code> (attribution), and the <code>LICENSE</code> (Apache-2.0 + Commons Clause).</p></div>
+        </div>
+        <div class="license" style="margin-top:40px">
+          <p><strong>Setup in three steps:</strong></p>
+          <p style="margin-top:10px">1. Unzip and upload the folder to your web root.<br>
+          2. Open <code>config.php</code> and set your admin password + lead email.<br>
+          3. Make sure <code>data/</code> and <code>assets/img/</code> are writable. Done.</p>
+          <p style="margin-top:12px">Full instructions are in <strong>README.md</strong> inside the ZIP.</p>
+        </div>
+        <p class="section-lede" style="margin-top:36px">Don't want to deal with hosting? <a href="index.html#get">We'll host it for you →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <p>Free, source-available, attribution required. <a href="https://github.com/Digital-Disconnections-LTD/arrow" rel="noopener">Source on GitHub</a>.</p>
+    <p style="margin-top:10px"><a class="backlink" href="https://discnxt.com" rel="noopener">Part of the Discnxt network</a></p>
+  </div></footer>
+</body>
+</html>

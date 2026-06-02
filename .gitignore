@@ -1,0 +1,16 @@
+# Never commit real secrets or captured leads
+config.php
+demo/config.php
+**/data/leads.json
+
+# Generated artifacts
+download/
+*.zip
+
+# Editor / OS cruft
+*.swp
+*.swo
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/

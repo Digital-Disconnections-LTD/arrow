@@ -1,0 +1,10 @@
+[
+  { "id": "g-01", "src": "assets/img/job-01.jpg", "w": 1200, "h": 900, "caption": "Spring property cleanup" },
+  { "id": "g-02", "src": "assets/img/job-02.jpg", "w": 1200, "h": 900, "caption": "Deck restoration & staining" },
+  { "id": "g-03", "src": "assets/img/job-03.jpg", "w": 1200, "h": 900, "caption": "Kitchen remodel haul-out" },
+  { "id": "g-04", "src": "assets/img/job-04.jpg", "w": 1200, "h": 900, "caption": "Lawn & landscape refresh" },
+  { "id": "g-05", "src": "assets/img/job-05.jpg", "w": 1200, "h": 900, "caption": "House power washing" },
+  { "id": "g-06", "src": "assets/img/job-06.jpg", "w": 1200, "h": 900, "caption": "Gutter clean & repair" },
+  { "id": "g-07", "src": "assets/img/job-07.jpg", "w": 1200, "h": 900, "caption": "Privacy fence install" },
+  { "id": "g-08", "src": "assets/img/job-08.jpg", "w": 1200, "h": 900, "caption": "Interior repaint" }
+]
