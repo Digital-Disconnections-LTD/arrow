@@ -105,4 +105,4 @@ See [`LICENSE`](LICENSE) and [`CREDITS.md`](CREDITS.md).
 
 ---
 
-Arrow is a project by **Digital Disconnections**. Part of the [Discnxt network](https://discnxt.com).
+Arrow is a project by **Digital Disconnections**. Part of the [Discnxt by Digital Disconnections](https://discnxt.com).

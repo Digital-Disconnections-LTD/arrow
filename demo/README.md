@@ -85,4 +85,4 @@ SMTP details).
 ---
 
 Free, source-available, attribution required. See `CREDITS.md`.
-Part of the [Discnxt network](https://discnxt.com).
+Part of the [Discnxt by Digital Disconnections](https://discnxt.com).
